@@ -1,0 +1,6 @@
+*.dmg
+*.app/
+*.deb
+__pycache__/
+.venv/
+dist/

@@ -1,0 +1,41 @@
+{
+  "version": "26.51.2",
+  "build": "199",
+  "minimum_macos": "15.0",
+  "sha256": "b74ccaa7ac5d4917743c034b62f1af30d19073753c54d68237324c57ea00588f",
+  "selected_required_frameworks": {
+    "Perplexity": {
+      "x86_64": [
+        "AppKit",
+        "ComputerDesktopUI",
+        "SwiftUI",
+        "WebKit"
+      ],
+      "arm64": [
+        "AppKit",
+        "ComputerDesktopUI",
+        "SwiftUI",
+        "WebKit"
+      ]
+    },
+    "ComputerDesktopUI": {
+      "x86_64": [
+        "AppKit",
+        "SwiftUI"
+      ],
+      "arm64": [
+        "AppKit",
+        "SwiftUI"
+      ]
+    }
+  },
+  "electron_framework": false,
+  "asar": [],
+  "html": [
+    "Frameworks/MarkdownCore.framework/Versions/A/Resources/katex-service.html",
+    "Frameworks/MarkdownCore.framework/Versions/A/Resources/katex.html",
+    "Frameworks/MarkdownUI.framework/Versions/A/Resources/mermaid.html",
+    "Frameworks/OfficeViewer.framework/Versions/A/Resources/office-viewer.html"
+  ],
+  "status": "unsupported"
+}
